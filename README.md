@@ -61,4 +61,4 @@ This project is licensed under the MIT License — free to use and modify.
 
 Rajeswaran
 📧 https://www.linkedin.com/in/rajeswaran-seenipandian-a72736332/
-💼 B.Tech Artificial Intelligence and Data Science
+💼 B.Tech Artificial Intelligence and Data Science nil
